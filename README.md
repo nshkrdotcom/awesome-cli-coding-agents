@@ -223,6 +223,8 @@ Sandboxes, routers, browser/terminal automation, and extension tools.
 
 - **[Claude Code Tools](https://github.com/pchalasani/claude-code-tools)** — Utilities around Claude Code workflows (automation helpers, helpers for common tasks).
 
+- **[AgentSessionManager](https://github.com/nshkrdotcom/agent_session_manager)** — Elixir infrastructure for orchestrating AI agent sessions across Claude, Codex, and Amp; unified lifecycle state machines, event streaming, pluggable persistence, cost tracking, and provider-agnostic observability via ports-and-adapters.
+
 - **[claude-cmd](https://github.com/kiliczsh/claude-cmd)** — Terminal wrapper for interacting with Claude models; often used as a building block in harness scripts.
 
 - **[claude-code-router](https://github.com/search?q=claude-code-router)** — Route Claude Code calls to alternative providers/endpoints (useful for self-hosting proxies).
